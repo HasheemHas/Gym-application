@@ -3,7 +3,8 @@ FROM node:20-alpine
 
 WORKDIR /app
 
-# Copy package files
+# Copy package files from the cp and elemets are needs to understand everwhere
+
 COPY package*.json ./
 
 # Install dependencies
